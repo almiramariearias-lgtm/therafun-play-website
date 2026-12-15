@@ -14,3 +14,4 @@ Steps:
 6. After deployment, open https://therafunplay.therafunplay.workers.dev/ and test the site and embedded form.
 
 Do not change the Worker name in wrangler.jsonc to `therafunplay2025` until the preview is approved.
+
